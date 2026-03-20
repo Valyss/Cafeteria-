@@ -1,0 +1,55 @@
+/* Estilos para el formulario */
+form {
+    margin: 20px;
+}
+
+/* Estilos para el contenedor del combo y su botón */
+.col-auto {
+    margin-bottom: 10px;
+}
+
+/* Estilos para el contenedor de la barra de búsqueda y su botón */
+.col-auto.ml-auto {
+    margin-bottom: 10px;
+}
+
+/* Estilos para el combobox */
+select {
+    width: 220px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Estilos para los botones */
+.btn-primary {
+    background-color: #702a02;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+/* Alineación de los botones */
+.col-auto .btn-primary {
+    float: right;
+}
+
+.col-auto.ml-auto .btn-primary {
+    float: left;
+}
+
+/* Estilos para la barra de búsqueda */
+.form-control {
+    width: 200px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* Alineación de la barra de búsqueda */
+.col-auto.ml-auto .form-control {
+    float: left;
+    margin-right: 10px;
+}
